@@ -1,0 +1,56 @@
+{
+  "eventos": {
+    "ACTIVO": {},
+    "CANCELADO": {
+      "1": {
+        "tipoEvento": "Fiesta",
+        "idEvento": 1,
+        "fechaEvento": "2025/12/24",
+        "capacidadEvento": 120,
+        "capacidadActualLocalidades": 100,
+        "localidades": {
+          "1": {
+            "idLocalidad": 1,
+            "precio": 12000.0,
+            "caracteristicas": "Zona VIP",
+            "esNumerada": false,
+            "disponible": true,
+            "vendidos": 0,
+            "disponibles": {},
+            "ocupados": {},
+            "numAsiento": 1,
+            "fila": "A",
+            "capacidad": 50
+          },
+          "2": {
+            "idLocalidad": 2,
+            "precio": 7000.0,
+            "caracteristicas": "Zona normal",
+            "esNumerada": false,
+            "disponible": true,
+            "vendidos": 0,
+            "disponibles": {},
+            "ocupados": {},
+            "numAsiento": 1,
+            "fila": "A",
+            "capacidad": 50
+          }
+        },
+        "promotorEvento": {
+          "reputacion": 0,
+          "nit": "12",
+          "id": 3,
+          "nombre": "JohanProm",
+          "email": "jsantanilla@",
+          "login": "jsantanilla3",
+          "password": "Prueba14",
+          "saldo": 0.0,
+          "fechaRegistro": "2025-11-18T19:32:45.858864800",
+          "rol": "PROMOTOR"
+        },
+        "idLocalidad": 3,
+        "estado": "CANCELADO"
+      }
+    }
+  }
+}
